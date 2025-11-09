@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEO Practice Answer Sheet</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Set up custom font (Inter) -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styles for radio button feedback */
+        .feedback {
+            display: none; /* Hide feedback by default */
+            font-weight: bold;
+            margin-left: 10px;
+        }
+        .correct {
+            color: green;
+        }
+        .incorrect {
+            color: red;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4 sm:p-6 lg:p-8">
+    <div class="bg-white w-full max-w-2xl mx-auto p-6 sm:p-8 rounded-xl shadow-lg">
+        
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-indigo-700">AEO Practice Answer Sheet</h1>
+            <p class="text-gray-600 mt-2">Select your answer for each question from the passages.</p>
+        </div>
+
+        <!-- Answer Form -->
+        <form id="answerForm" class="space-y-8">
+
+            <!-- Passage 1 -->
+            <fieldset class="space-y-4">
+                <legend class="text-2xl font-semibold text-gray-800 border-b border-indigo-200 pb-2 w-full">
+                    🌏 Passage 1: The School Recycling Project
+                </legend>
+                
+                <!-- Question 1.1 -->
+                <div class="question-group" data-question="p1-q1">
+                    <p class="text-lg font-medium text-gray-700">Question 1:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q1" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p1-q1-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q1" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p1-q1-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q1" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p1-q1-C"></span>
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- Question 1.2 -->
+                <div class="question-group" data-question="p1-q2">
+                    <p class="text-lg font-medium text-gray-700">Question 2:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q2" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p1-q2-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q2" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p1-q2-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q2" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p1-q2-C"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 1.3 -->
+                <div class="question-group" data-question="p1-q3">
+                    <p class="text-lg font-medium text-gray-700">Question 3:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q3" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p1-q3-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q3" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p1-q3-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p1-q3" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p1-q3-C"></span>
+                        </label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Passage 2 -->
+            <fieldset class="space-y-4">
+                <legend class="text-2xl font-semibold text-gray-800 border-b border-indigo-200 pb-2 w-full">
+                    🍜 Passage 2: A Visit to the Floating Market
+                </legend>
+                
+                <!-- Question 2.1 -->
+                <div class="question-group" data-question="p2-q1">
+                    <p class="text-lg font-medium text-gray-700">Question 1:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q1" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p2-q1-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q1" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p2-q1-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q1" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p2-q1-C"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2.2 -->
+                <div class="question-group" data-question="p2-q2">
+                    <p class="text-lg font-medium text-gray-700">Question 2:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q2" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p2-q2-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q2" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p2-q2-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q2" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p2-q2-C"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 2.3 -->
+                <div class="question-group" data-question="p2-q3">
+                    <p class="text-lg font-medium text-gray-700">Question 3:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q3" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p2-q3-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q3" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p2-q3-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p2-q3" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p2-q3-C"></span>
+                        </label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Passage 3 -->
+            <fieldset class="space-y-4">
+                <legend class="text-2xl font-semibold text-gray-800 border-b border-indigo-200 pb-2 w-full">
+                    🐘 Passage 3: The Elephant Sanctuary
+                </legend>
+                
+                <!-- Question 3.1 -->
+                <div class="question-group" data-question="p3-q1">
+                    <p class="text-lg font-medium text-gray-700">Question 1:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q1" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p3-q1-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q1" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p3-q1-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q1" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p3-q1-C"></span>
+                        </ciabel>
+                    </div>
+                </div>
+
+                <!-- Question 3.2 -->
+                <div class="question-group" data-question="p3-q2">
+                    <p class="text-lg font-medium text-gray-700">Question 2:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q2" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p3-q2-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q2" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p3-q2-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q2" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p3-q2-C"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3.3 -->
+                <div class="question-group" data-question="p3-q3">
+                    <p class="text-lg font-medium text-gray-700">Question 3:</p>
+                    <div class="mt-2 space-y-2 pl-4">
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q3" value="A" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option A</span>
+                            <span class="feedback ml-4" id="fb-p3-q3-A"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q3" value="B" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option B</span>
+                            <span class="feedback ml-4" id="fb-p3-q3-B"></span>
+                        </label>
+                        <label class="flex items-center text-gray-600">
+                            <input type="radio" name="p3-q3" value="C" class="h-4 w-4 text-indigo-600 border-gray-300 focus:ring-indigo-500">
+                            <span class="ml-3">Option C</span>
+                            <span class="feedback ml-4" id="fb-p3-q3-C"></span>
+                        </label>
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Submission Area -->
+            <div class="mt-10 pt-6 border-t border-gray-200">
+                <div class="flex flex-col sm:flex-row items-center justify-between">
+                    <button type="button" id="checkButton" class="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-8 rounded-lg shadow-md transition duration-300 ease-in-out focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50">
+                        Check My Answers
+                    </button>
+                    <!-- Result message box -->
+                    <div id="resultBox" class="hidden mt-4 sm:mt-0 sm:ml-6 p-4 rounded-lg text-center font-semibold">
+                        <!-- Message will be inserted here -->
+                    </div>
+                </div>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- JavaScript for Checking Answers -->
+    <script>
+        // Define the correct answers
+        const correctAnswers = {
+            'p1-q1': 'C',
+            'p1-q2': 'B',
+            'p1-q3': 'B',
+            'p2-q1': 'C',
+            'p2-q2': 'B',
+            'p2-q3': 'C',
+            'p3-q1': 'B',
+            'p3-q2': 'B',
+            'p3-q3': 'C'
+        };
+
+        const checkButton = document.getElementById('checkButton');
+        const resultBox = document.getElementById('resultBox');
+        const form = document.getElementById('answerForm');
+
+        checkButton.addEventListener('click', function() {
+            let score = 0;
+            const totalQuestions = Object.keys(correctAnswers).length;
+            
+            // Reset all feedback
+            const allFeedback = document.querySelectorAll('.feedback');
+            allFeedback.forEach(fb => {
+                fb.style.display = 'none';
+                fb.textContent = '';
+                fb.classList.remove('correct', 'incorrect');
+            });
+
+            // Iterate over each question group
+            for (const questionName in correctAnswers) {
+                const correctAnswer = correctAnswers[questionName];
+                const selectedOption = form.elements[questionName];
+                
+                let selectedValue = null;
+                if (selectedOption) {
+                    selectedValue = selectedOption.value;
+                }
+
+                if (selectedValue) {
+                    const feedbackElement = document.getElementById(`fb-${questionName}-${selectedValue}`);
+                    const correctFeedbackElement = document.getElementById(`fb-${questionName}-${correctAnswer}`);
+
+                    if (selectedValue === correctAnswer) {
+                        score++;
+                        feedbackElement.textContent = '✔ Correct';
+                        feedbackElement.classList.add('correct');
+                        feedbackElement.style.display = 'inline';
+                    } else {
+                        feedbackElement.textContent = '✖ Incorrect';
+                        feedbackElement.classList.add('incorrect');
+                        feedbackElement.style.display = 'inline';
+                        
+                        // Also show the correct answer
+                        if (correctFeedbackElement) {
+                            correctFeedbackElement.textContent = '✔ Correct Answer';
+                            correctFeedbackElement.classList.add('correct');
+                            correctFeedbackElement.style.display = 'inline';
+                        }
+                    }
+                } else {
+                    // No answer selected, mark the correct one
+                    const correctFeedbackElement = document.getElementById(`fb-${questionName}-${correctAnswer}`);
+                    if (correctFeedbackElement) {
+                        correctFeedbackElement.textContent = '✔ Correct Answer';
+                        correctFeedbackElement.classList.add('correct');
+                        correctFeedbackElement.style.display = 'inline';
+                    }
+                }
+            }
+
+            // Display the final score
+            resultBox.style.display = 'block';
+            resultBox.textContent = `You scored ${score} out of ${totalQuestions}!`;
+
+            if (score === totalQuestions) {
+                resultBox.classList.add('bg-green-100', 'text-green-800');
+                resultBox.classList.remove('bg-red-100', 'text-red-800');
+            } else {
+                resultBox.classList.add('bg-red-100', 'text-red-800');
+                resultBox.classList.remove('bg-green-100', 'text-green-800');
+            }
+            
+            // Change button text to "Try Again"
+            checkButton.textContent = 'Try Again';
+            checkButton.id = 'resetButton';
+            
+            // Add reset functionality
+            document.getElementById('resetButton').addEventListener('click', function() {
+                form.reset();
+                allFeedback.forEach(fb => {
+                    fb.style.display = 'none';
+                    fb.textContent = '';
+                    fb.classList.remove('correct', 'incorrect');
+                });
+                resultBox.style.display = 'none';
+                this.textContent = 'Check My Answers';
+                this.id = 'checkButton';
+                // Re-add the original listener (this is tricky, better to reload or just reset UI)
+                // For simplicity, we'll just reset the UI. The main listener is still active.
+                // Ah, the listener is gone. Let's just reload the page for simplicity.
+                location.reload(); 
+                // A more advanced solution would re-attach the 'checkButton' listener,
+                // but for this simple app, a reset is fine.
+            });
+        });
+
+    </script>
+</body>
+</html>
